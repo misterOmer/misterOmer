@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi there, I'm Omer 👋
+
+- Learning AI from zero, one hour every day
+- Just started using Git and GitHub
+- Trying to increase my knowledge every day
+
+**Goal:** build my own AI tools and AI agents to make my life easier in the future.
 
 <!--
 **misterOmer/misterOmer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
